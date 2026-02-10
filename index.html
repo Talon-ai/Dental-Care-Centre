@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Care Centre | Premium Holistic Dentistry Pretoria North</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon"><i class="fas fa-tooth"></i></span>
+                <div class="logo-text">
+                    <span class="brand">DENTAL CARE</span>
+                    <span class="sub-brand">CENTRE</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Our Practice</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#booking" class="btn-primary">Book Appointment</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content fade-in">
+                <div class="badge"><i class="fas fa-star"></i> 4.7 Rating (54 Reviews)</div>
+                <h1>Gentle, Modern Dental Care You Can Trust</h1>
+                <p>Welcome to Pretoria North's premier medical-aid based practice. We combine a holistic care approach with world-class technology for a pain-free experience.</p>
+                <div class="hero-btns">
+                    <a href="#booking" class="btn-primary">Request Appointment</a>
+                    <a href="tel:0125466863" class="btn-outline"><i class="fas fa-phone"></i> 012 546 6863</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in">
+                <div class="image-stack">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=800" alt="Clinic Interior" class="main-img">
+                    <div class="floating-card">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>Holistic Approach</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="trust-bar">
+        <div class="container bar-flex">
+            <span><i class="fas fa-shield-check"></i> All Medical Aids Accepted</span>
+            <span><i class="fas fa-user-shield"></i> Regular Pain Checks</span>
+            <span><i class="fas fa-award"></i> Quality Guaranteed</span>
+        </div>
+    </div>
+
+    <section id="about" class="about">
+        <div class="container grid-2">
+            <div class="about-text scroll-reveal">
+                <span class="section-subtitle">Why Choose Us</span>
+                <h2>Comfortable Dentistry for the Whole Family</h2>
+                <p>Located in the <strong>De Jongh Sentrum</strong>, our practice is built on the foundation of patient comfort. We understand that dental visits can be stressful, which is why our friendly staff ensures a warm, reassuring environment.</p>
+                <ul class="check-list">
+                    <li><i class="fas fa-check"></i> High-quality dental restorations</li>
+                    <li><i class="fas fa-check"></i> Modern diagnostic equipment</li>
+                    <li><i class="fas fa-check"></i> Focused on long-term oral health</li>
+                </ul>
+            </div>
+            <div class="about-stats grid-2">
+                <div class="stat-card"><h3>54+</h3><p>Patient Reviews</p></div>
+                <div class="stat-card"><h3>100%</h3><p>Pain-Check Focus</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Specialized Care</h2>
+                <p>Premium dental solutions tailored to your unique needs.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card scroll-reveal">
+                    <div class="card-icon"><i class="fas fa-stethoscope"></i></div>
+                    <h3>General Checkups</h3>
+                    <p>Comprehensive screenings and preventative care for all ages.</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <div class="card-icon"><i class="fas fa-broom"></i></div>
+                    <h3>Teeth Cleaning</h3>
+                    <p>Professional scaling and polishing for a radiant, healthy smile.</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <div class="card-icon"><i class="fas fa-tooth"></i></div>
+                    <h3>Crowns & Bridges</h3>
+                    <p>Durable, natural-looking restorations to rebuild your confidence.</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <div class="card-icon"><i class="fas fa-magic"></i></div>
+                    <h3>Cosmetic Dentistry</h3>
+                    <p>Advanced whitening and smile makeovers using premium materials.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="booking">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <h2>Book Your Visit</h2>
+                    <p>Join our practice today. Fill out the form and our receptionist will call you back to confirm your time.</p>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Rachel De Beer & Ben Viljoen St, Pretoria North</p>
+                    </div>
+                </div>
+                <form id="appointmentForm" class="booking-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="tel" placeholder="Phone Number" required>
+                    </div>
+                    <select required>
+                        <option value="" disabled selected>Select Service</option>
+                        <option>General Checkup</option>
+                        <option>Teeth Cleaning</option>
+                        <option>Emergency Care</option>
+                    </select>
+                    <input type="date" required>
+                    <textarea placeholder="Any specific concerns?"></textarea>
+                    <button type="submit" class="btn-primary full-width">Secure My Slot</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="grid-2">
+                <div class="contact-details">
+                    <h2>Visit Our Practice</h2>
+                    <p><strong>Address:</strong> De Jongh Sentrum, C/o Rachel De Beer & Ben Viljoen St, Pretoria North, 0182</p>
+                    <p><strong>Hours:</strong> Mon – Fri: 08:00 – 17:00</p>
+                    <p><strong>Phone:</strong> 012 546 6863</p>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3595.6678255474665!2d28.17688!3d-25.68237!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e956461a5c64391%3A0xc3f60b4353d9e8b9!2sPretoria%20North!5e0!3m2!1sen!2sza!4v1715600000000!5m2!1sen!2sza" width="100%" height="300" style="border:0; border-radius: 15px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Dental Care Centre. Pretoria North. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
